@@ -19,11 +19,11 @@ const Contact: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 uppercase tracking-wide">Full Name</label>
-                <input type="text" id="name" placeholder="John Doe" className="w-full px-5 py-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-primary-light focus:border-transparent outline-none transition-all dark:text-white" />
+                <input type="text" id="name" placeholder="Alamin Akon" className="w-full px-5 py-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-primary-light focus:border-transparent outline-none transition-all dark:text-white" />
               </div>
               <div>
                 <label htmlFor="email" className="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 uppercase tracking-wide">Email Address</label>
-                <input type="email" id="email" placeholder="john@example.com" className="w-full px-5 py-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-primary-light focus:border-transparent outline-none transition-all dark:text-white" />
+                <input type="email" id="email" placeholder="alamin@example.com" className="w-full px-5 py-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-primary-light focus:border-transparent outline-none transition-all dark:text-white" />
               </div>
             </div>
             <div>
